@@ -16,7 +16,7 @@ Trong bước này, chúng ta sẽ tạo IAM roles kết hợp các policies c�
    - Trong IAM Console, đi đến **Roles**
    - Click **"Create role"**
 
-![Điều hướng đến Create Role](/images/4-iam-policies/4.4-createroles/iam-001-navigate.png)
+![Điều hướng đến Create Role](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-001-navigate.png)
 
 ### Bước 2: Tạo Application Service Role
 
@@ -25,7 +25,7 @@ Trong bước này, chúng ta sẽ tạo IAM roles kết hợp các policies c�
    - Chọn **EC2** làm service sẽ assume role này
    - Click **"Next"**
 
-![Chọn Trusted Entity](/images/4-iam-policies/4.4-createroles/iam-002-trusted-entity.png)
+![Chọn Trusted Entity](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-002-trusted-entity.png)
 
 1. **Gắn Policies**
    - Tìm và chọn: `ZeroTrust-Application-Policy`
@@ -36,7 +36,7 @@ Trong bước này, chúng ta sẽ tạo IAM roles kết hợp các policies c�
    - **Role name**: `ZeroTrust-ApplicationService-Role`
    - Click **"Create role"**
 
-![Xem lại Application Role](/images/4-iam-policies/4.4-createroles/iam-005-review-app-role.png)
+![Xem lại Application Role](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-005-review-app-role.png)
 
 ### Bước 3: Tạo Database Service Role
 
@@ -45,7 +45,7 @@ Trong bước này, chúng ta sẽ tạo IAM roles kết hợp các policies c�
    - Chọn **AWS service** → **Lambda** 
    - Click **"Next"**
 
-![Database Role Trusted Entity](/images/4-iam-policies/4.4-createroles/iam-006-db-trusted-entity.png)
+![Database Role Trusted Entity](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-006-db-trusted-entity.png)
 
 1. **Gắn Database Policies**
    - Tìm và chọn: `ZeroTrust-Database-Policy`
@@ -58,7 +58,7 @@ Trong bước này, chúng ta sẽ tạo IAM roles kết hợp các policies c�
    - **Role description**: `Zero Trust role for database services with VPC access and monitoring`
    - Click **"Create role"**
 
-![Database Role Review](/images/4-iam-policies/4.4-createroles/iam-008-db-role-review.png)
+![Database Role Review](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-008-db-role-review.png)
 
 ### Bước 4: Cấu hình Role Trust Relationships
 

@@ -17,7 +17,7 @@ In this step, we will enable Amazon GuardDuty to provide intelligent threat dete
    - Click on **GuardDuty** service
    - Ensure you're in **Asia Pacific (Singapore)** region
 
-![Navigate to GuardDuty](../../images/6-guardduty/6.1-enableguardduty/gd-001-navigate.png)
+![Navigate to GuardDuty](../..https://kim-kha.github.io/nguyenkimkha.io/images/6-guardduty/6.1-enableguardduty/gd-001-navigate.png)
 
 ### Step 2: Enable GuardDuty
 
@@ -39,7 +39,7 @@ In this step, we will enable Amazon GuardDuty to provide intelligent threat dete
    - Navigate **Settings** → **S3 Protection**
    - Enable **S3 Protection**
    - 
-![S3 Protection](../../images/6-guardduty/6.1-enableguardduty/gd-010-s3-protection.png)
+![S3 Protection](../..https://kim-kha.github.io/nguyenkimkha.io/images/6-guardduty/6.1-enableguardduty/gd-010-s3-protection.png)
 
 ### Summary
 

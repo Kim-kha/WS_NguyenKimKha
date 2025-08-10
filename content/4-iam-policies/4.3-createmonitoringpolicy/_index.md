@@ -16,7 +16,7 @@ In this step, we will create an IAM policy for monitoring and logging services w
    - In IAM Console, go to **Policies**
    - Click **"Create policy"**
 
-![Navigate to Create Policy](../../images/4-iam-policies/4.3-createmonitoringpolicy/iam-001-navigate.png)
+![Navigate to Create Policy](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.3-createmonitoringpolicy/iam-001-navigate.png)
 
 ### Step 2: Create Monitoring Policy JSON
 
@@ -141,7 +141,7 @@ In this step, we will create an IAM policy for monitoring and logging services w
    - Click **"Create policy"**
    - Verify creation success
 
-![Policy Created](../../images/4-iam-policies/4.3-createmonitoringpolicy/iam-004-policy-created.png)
+![Policy Created](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.3-createmonitoringpolicy/iam-004-policy-created.png)
 
 
 

@@ -17,7 +17,7 @@ Trong bước này, chúng ta sẽ kích hoạt Amazon GuardDuty để cung cấ
    - Click vào dịch vụ **GuardDuty**
    - Đảm bảo bạn đang trong region **Asia Pacific (Singapore)**
 
-![Điều hướng đến GuardDuty](/images/6-guardduty/6.1-enableguardduty/gd-001-navigate.png)
+![Điều hướng đến GuardDuty](https://kim-kha.github.io/nguyenkimkha.io/images/6-guardduty/6.1-enableguardduty/gd-001-navigate.png)
 
 ### Bước 2: Kích hoạt GuardDuty
 
@@ -39,7 +39,7 @@ Trong bước này, chúng ta sẽ kích hoạt Amazon GuardDuty để cung cấ
    - Đi đến **Settings** → **S3 Protection**
    - Kích hoạt **S3 Protection**
 
-![S3 Protection](/images/6-guardduty/6.1-enableguardduty/gd-010-s3-protection.png)
+![S3 Protection](https://kim-kha.github.io/nguyenkimkha.io/images/6-guardduty/6.1-enableguardduty/gd-010-s3-protection.png)
 
 
 ### Tóm tắt

@@ -17,7 +17,7 @@ In this step, we will create an IAM policy for application services following Ze
    - Click on **IAM** service
    - Go to **Policies** in the left panel
 
-![Navigate to IAM Policies](../../images/4-iam-policies/4.1-createapppolicy/iam-001-navigate.png)
+![Navigate to IAM Policies](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.1-createapppolicy/iam-001-navigate.png)
 
 ### Step 2: Create Application Policy
 
@@ -25,7 +25,7 @@ In this step, we will create an IAM policy for application services following Ze
    - Click **"Create policy"**
    - Select **JSON** tab for advanced policy creation
 
-![Create Policy](../../images/4-iam-policies/4.1-createapppolicy/iam-002-create-policy.png)
+![Create Policy](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.1-createapppolicy/iam-002-create-policy.png)
 
 ### Step 3: Configure Application Policy JSON
 
@@ -132,7 +132,7 @@ In this step, we will create an IAM policy for application services following Ze
    - **Name**: `ZeroTrust-Application-Policy`
    - **Description**: `Zero Trust policy for application tier`
 
-![Policy Review](../../images/4-iam-policies/4.1-createapppolicy/iam-004-policy-review.png)
+![Policy Review](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.1-createapppolicy/iam-004-policy-review.png)
 
 ### Step 5: Create and Verify Policy
 
@@ -140,7 +140,7 @@ In this step, we will create an IAM policy for application services following Ze
    - Click **"Create policy"**
    - Verify policy appears in policies list
 
-![Policy Created](../../images/4-iam-policies/4.1-createapppolicy/iam-005-policy-created.png)
+![Policy Created](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.1-createapppolicy/iam-005-policy-created.png)
 
 2. **Review Policy Permissions**
    - Click on the created policy

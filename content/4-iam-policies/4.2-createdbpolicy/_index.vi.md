@@ -16,7 +16,7 @@ Trong bước này, chúng ta sẽ tạo IAM policy rất hạn chế cho databa
    - Trong IAM Console, đi đến **Policies**
    - Click **"Create policy"**
 
-![Điều hướng đến Create Policy](/images/4-iam-policies/4.2-createdbpolicy/iam-001-navigate.png)
+![Điều hướng đến Create Policy](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.2-createdbpolicy/iam-001-navigate.png)
 
 ### Bước 2: Tạo Database Policy JSON
 
@@ -126,7 +126,7 @@ Trong bước này, chúng ta sẽ tạo IAM policy rất hạn chế cho databa
    - Click **"Create policy"**
    - Xác minh tạo thành công
 
-![Policy đã tạo](/images/4-iam-policies/4.2-createdbpolicy/iam-004-policy-created.png)
+![Policy đã tạo](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.2-createdbpolicy/iam-004-policy-created.png)
 
 
 ### Tóm tắt

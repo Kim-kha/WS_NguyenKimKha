@@ -17,7 +17,7 @@ In this step, we will configure Amazon SNS (Simple Notification Service) to deli
    - Click on **Simple Notification Service**
    - Ensure you're in **Asia Pacific (Singapore)** region
 
-![Navigate to SNS](../../images/7-monitoring/7.3-setupsns/sns-001-navigate.png)
+![Navigate to SNS](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-001-navigate.png)
 
 ### Step 2: Create Security Alerts Topic
 
@@ -29,7 +29,7 @@ In this step, we will configure Amazon SNS (Simple Notification Service) to deli
    - **Name**: `ZeroTrust-Security-Alerts`
    - **Display name**: `Zero Trust Security Alerts`
 
-![Configure Topic](../../images/7-monitoring/7.3-setupsns/sns-003-configure-topic.png)
+![Configure Topic](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-003-configure-topic.png)
 
 ### Step 3: Configure Topic Settings
 
@@ -64,7 +64,7 @@ In this step, we will configure Amazon SNS (Simple Notification Service) to deli
 }
 ```
 
-![Access Policy](../../images/7-monitoring/7.3-setupsns/sns-004-access-policy.png)
+![Access Policy](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-004-access-policy.png)
 
 ### Step 4: Configure Encryption Settings
 
@@ -83,7 +83,7 @@ In this step, we will configure Amazon SNS (Simple Notification Service) to deli
    - **Protocol**: Email
    - **Endpoint**: Your security team email address
 
-![Email Subscription](../../images/7-monitoring/7.3-setupsns/sns-007-email-subscription.png)
+![Email Subscription](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-007-email-subscription.png)
 
 
 ### Step 6: Confirm Subscriptions
@@ -92,13 +92,13 @@ In this step, we will configure Amazon SNS (Simple Notification Service) to deli
    - Check email inbox for confirmation message
    - Click **"Confirm subscription"** link
 
-![Confirm Email](../../images/7-monitoring/7.3-setupsns/sns-010-confirm-email.png)
+![Confirm Email](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-010-confirm-email.png)
 
 2. **Verify Active Subscriptions**
    - All subscriptions should show "Confirmed" status
    - Test subscriptions are working properly
 
-![Verify Subscriptions](../../images/7-monitoring/7.3-setupsns/sns-011-verify-subscriptions.png)
+![Verify Subscriptions](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-011-verify-subscriptions.png)
 
 ### Step 7: Test SNS Configuration
 

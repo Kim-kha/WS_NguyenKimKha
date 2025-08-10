@@ -17,7 +17,7 @@ In this step, we will create a comprehensive CloudWatch dashboard to monitor all
    - Click on **CloudWatch** service
    - Go to **Dashboards** in the left panel
 
-![Navigate to CloudWatch](../../images/7-monitoring/7.1-createdashboard/cw-001-navigate.png)
+![Navigate to CloudWatch](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.1-createdashboard/cw-001-navigate.png)
 
 ### Step 2: Create New Dashboard
 
@@ -26,7 +26,7 @@ In this step, we will create a comprehensive CloudWatch dashboard to monitor all
    - Enter dashboard name: `ZeroTrust-Security-Dashboard`
    - Select dashboard type: **Line** (we'll add various widget types)
 
-![Create Dashboard](../../images/7-monitoring/7.1-createdashboard/cw-002-create-dashboard.png)
+![Create Dashboard](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.1-createdashboard/cw-002-create-dashboard.png)
 
 ### Step 3: Add EC2 Logs Widget
 
@@ -41,7 +41,7 @@ In this step, we will create a comprehensive CloudWatch dashboard to monitor all
 - **NetworkPacketsIn**
 - **NetworkPacketsOut**
 
-![VPC Flow Logs Widget](../../images/7-monitoring/7.1-createdashboard/cw-003-vpc-widget.png)
+![VPC Flow Logs Widget](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.1-createdashboard/cw-003-vpc-widget.png)
 
 ## 🔐 Security Layers Active
 - ✅ WAF Protection: Enabled

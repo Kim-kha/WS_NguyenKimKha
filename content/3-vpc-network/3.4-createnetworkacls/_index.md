@@ -16,7 +16,7 @@ In this step, we will create Network ACLs to provide subnet-level filtering as a
    - In VPC Console, click **"Network ACLs"** in the left panel
    - You'll see the Network ACLs for ZeroTrust-VPC
 
-![Navigate to Network ACLs](../../images/3-vpc-network/3.4-createnetworkacls/nacl-001-navigate.png)
+![Navigate to Network ACLs](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.4-createnetworkacls/nacl-001-navigate.png)
 
 ### Step 2: Create Private Subnet Network ACL
 
@@ -28,7 +28,7 @@ In this step, we will create Network ACLs to provide subnet-level filtering as a
 - **Name tag**: `ZeroTrust-Private-NACL`
 - **VPC**: `ZeroTrust-VPC`
 
-![Create Private Network ACL](../../images/3-vpc-network/3.4-createnetworkacls/nacl-002-create.png)
+![Create Private Network ACL](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.4-createnetworkacls/nacl-002-create.png)
 
 ### Step 3: Configure Inbound Rules for Private NACL
 
@@ -42,7 +42,7 @@ In this step, we will create Network ACLs to provide subnet-level filtering as a
 | 130 | SSH | TCP | 22 | 10.0.1.0/24 | ALLOW |
 | 140 | SSH | TCP | 22 | 10.0.2.0/24 | ALLOW |
 
-![Private NACL Inbound Rules](../../images/3-vpc-network/3.4-createnetworkacls/nacl-003-inbound-rules.png)
+![Private NACL Inbound Rules](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.4-createnetworkacls/nacl-003-inbound-rules.png)
 
 ### Step 4: Configure Outbound Rules for Private NACL
 
@@ -55,7 +55,7 @@ In this step, we will create Network ACLs to provide subnet-level filtering as a
 | 120 | Custom TCP | TCP | 1024-65535 | 10.0.0.0/16 | ALLOW |
 
 
-![Private NACL Outbound Rules](../../images/3-vpc-network/3.4-createnetworkacls/nacl-004-outbound-rules.png)
+![Private NACL Outbound Rules](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.4-createnetworkacls/nacl-004-outbound-rules.png)
 
 
 ### Summary

@@ -28,14 +28,14 @@ Trong bước này, chúng ta sẽ tạo VPC Endpoints để kích hoạt kết 
 - **Service name**: `com.amazonaws.ap-southeast-1.lambda`
 - **Type**: Gateway
 
-![Tạo Lambda Gateway Endpoint](/images/3-vpc-network/3.3-createvpcendpoints/endpoint-002-lambda-gateway.png)
+![Tạo Lambda Gateway Endpoint](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-002-lambda-gateway.png)
 
 1. **Cấu hình VPC và Route Tables**
    - **VPC**: `ZeroTrust-VPC`
    - **Route tables**: Chọn private subnet route tables
    - **Policy**: Full access 
 
-![Cấu hình lambda Endpoint](/images/3-vpc-network/3.3-createvpcendpoints/endpoint-003-lambda-config.png)
+![Cấu hình lambda Endpoint](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-003-lambda-config.png)
 
 ### Bước 3: Tạo DynamoDB Gateway Endpoint
 
@@ -49,7 +49,7 @@ Trong bước này, chúng ta sẽ tạo VPC Endpoints để kích hoạt kết 
 - **Service name**: `com.amazonaws.ap-southeast-1.dynamodb`
 - **Type**: Gateway
 
-![Tạo DynamoDB Gateway Endpoint](/images/3-vpc-network/3.3-createvpcendpoints/endpoint-004-dynamodb.png)
+![Tạo DynamoDB Gateway Endpoint](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-004-dynamodb.png)
 
 2. **Cấu hình Route Tables**
    - **VPC**: `ZeroTrust-VPC`
@@ -74,7 +74,7 @@ Trong bước này, chúng ta sẽ tạo VPC Endpoints để kích hoạt kết 
    - **Security groups**: `ZeroTrust-App-SG`
    - **Private DNS names**: Enable
 
-![EC2 Endpoint](/images/3-vpc-network/3.3-createvpcendpoints/endpoint-006-EC2.png)
+![EC2 Endpoint](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-006-EC2.png)
 
 ### Bước 5: Tạo SSM Interface Endpoint
 
@@ -85,7 +85,7 @@ Trong bước này, chúng ta sẽ tạo VPC Endpoints để kích hoạt kết 
    - **Subnets**: Private subnets
    - **Security groups**: `ZeroTrust-VPCEndpoint-SG`
 
-![SSM Interface Endpoint](/images/3-vpc-network/3.3-createvpcendpoints/endpoint-007-SSM.png)
+![SSM Interface Endpoint](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-007-SSM.png)
 
 
 ### Tóm tắt

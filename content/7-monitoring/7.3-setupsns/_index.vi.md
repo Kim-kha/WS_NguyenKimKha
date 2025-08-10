@@ -17,7 +17,7 @@ Trong bước này, chúng ta sẽ cấu hình Amazon SNS (Simple Notification S
    - Click vào **Simple Notification Service**
    - Đảm bảo bạn trong region **Asia Pacific (Singapore)**
 
-![Điều hướng đến SNS](/images/7-monitoring/7.3-setupsns/sns-001-navigate.png)
+![Điều hướng đến SNS](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-001-navigate.png)
 
 ### Bước 2: Tạo Security Alerts Topic
 
@@ -29,7 +29,7 @@ Trong bước này, chúng ta sẽ cấu hình Amazon SNS (Simple Notification S
    - **Name**: `ZeroTrust-Security-Alerts`
    - **Display name**: `Zero Trust Security Alerts`
 
-![Cấu hình Topic](/images/7-monitoring/7.3-setupsns/sns-003-configure-topic.png)
+![Cấu hình Topic](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-003-configure-topic.png)
 
 ### Bước 3: Cấu hình Topic Settings
 
@@ -64,7 +64,7 @@ Trong bước này, chúng ta sẽ cấu hình Amazon SNS (Simple Notification S
 }
 ```
 
-![Access Policy](/images/7-monitoring/7.3-setupsns/sns-004-access-policy.png)
+![Access Policy](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-004-access-policy.png)
 
 ### Bước 4: Cấu hình Encryption Settings
 
@@ -83,7 +83,7 @@ Trong bước này, chúng ta sẽ cấu hình Amazon SNS (Simple Notification S
    - **Protocol**: Email
    - **Endpoint**: Security team email address của bạn
 
-![Email Subscription](/images/7-monitoring/7.3-setupsns/sns-007-email-subscription.png)
+![Email Subscription](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-007-email-subscription.png)
 
 ### Bước 6: Confirm Subscriptions
 
@@ -91,13 +91,13 @@ Trong bước này, chúng ta sẽ cấu hình Amazon SNS (Simple Notification S
    - Check email inbox cho confirmation message
    - Click **"Confirm subscription"** link
 
-![Confirm Email](/images/7-monitoring/7.3-setupsns/sns-010-confirm-email.png)
+![Confirm Email](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-010-confirm-email.png)
 
 2. **Xác minh Active Subscriptions**
    - Tất cả subscriptions nên show "Confirmed" status
    - Test subscriptions hoạt động properly
 
-![Xác minh Subscriptions](/images/7-monitoring/7.3-setupsns/sns-011-verify-subscriptions.png)
+![Xác minh Subscriptions](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.3-setupsns/sns-011-verify-subscriptions.png)
 
 ### Bước 7: Test SNS Configuration
 

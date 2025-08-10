@@ -17,7 +17,7 @@ In this step, we will add AWS managed rule groups to our Web ACL to protect agai
    - Go to **Rules** tab
    - Click **"Add rules"** → **"Add managed rule groups"**
 
-![Access Web ACL Rules](../../images/5-waf-config/5.2-addmanagedrulesgroups/waf-001-access-rules.png)
+![Access Web ACL Rules](../..https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-001-access-rules.png)
 
 ### Step 2: Add AWS Core Rule Set
 
@@ -26,13 +26,13 @@ In this step, we will add AWS managed rule groups to our Web ACL to protect agai
    - Select **Core rule set**
    - This protects against OWASP Top 10 vulnerabilities
 
-![Add Core Rule Set](../../images/5-waf-config/5.2-addmanagedrulesgroups/waf-002-core-ruleset.png)
+![Add Core Rule Set](../..https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-002-core-ruleset.png)
 
 2. **Configure Core Rule Set**
    - **Version**: Keep default 
    - **Action**: Block
 
-![Configure Core Rule Set](../../images/5-waf-config/5.2-addmanagedrulesgroups/waf-003-configure-core.png)
+![Configure Core Rule Set](../..https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-003-configure-core.png)
 
 ### Step 3: Add Known Bad Inputs Rule Set
 
@@ -40,13 +40,13 @@ In this step, we will add AWS managed rule groups to our Web ACL to protect agai
    - Select **Known bad inputs**
    - This blocks requests with malicious payloads
 
-![Add Known Bad Inputs](../../images/5-waf-config/5.2-addmanagedrulesgroups/waf-004-known-bad-inputs.png)
+![Add Known Bad Inputs](../..https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-004-known-bad-inputs.png)
 
 2. **Configure Known Bad Inputs**
    - **Action**: Block
    - **Version**: Default 
 
-![Configure Known Bad Inputs](../../images/5-waf-config/5.2-addmanagedrulesgroups/waf-005-configure-known-bad.png)
+![Configure Known Bad Inputs](../..https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-005-configure-known-bad.png)
 
 ### Step 4: Add SQL Injection Rule Set
 
@@ -54,13 +54,13 @@ In this step, we will add AWS managed rule groups to our Web ACL to protect agai
    - Select **SQL database**
    - Protects against SQL injection attacks
 
-![Add SQL Protection](../../images/5-waf-config/5.2-addmanagedrulesgroups/waf-006-sql-protection.png)
+![Add SQL Protection](../..https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-006-sql-protection.png)
 
 2. **Configure SQL Protection**
    - **Action**: Block
    - **Version**: Default
 
-![Configure SQL Protection](../../images/5-waf-config/5.2-addmanagedrulesgroups/waf-007-configure-sql.png)
+![Configure SQL Protection](../..https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-007-configure-sql.png)
 
 ### Step 5: Add Rate Limiting Rule
 
@@ -74,7 +74,7 @@ In this step, we will add AWS managed rule groups to our Web ACL to protect agai
    - **Rate limit**: 2000 requests per 5 minutes
    - **Action**: Block
 
-![Cấu hình Rate Limiting](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-013-configure-rate-limit.png)
+![Cấu hình Rate Limiting](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-013-configure-rate-limit.png)
 
 ### Step 6: Review and Apply Rules
 
@@ -88,7 +88,7 @@ In this step, we will add AWS managed rule groups to our Web ACL to protect agai
    - Click **"Save"** to apply all rules
    - Verify rules are active and properly configured
 
-![Apply Rules](../../images/5-waf-config/5.2-addmanagedrulesgroups/waf-015-apply-rules.png)
+![Apply Rules](../..https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-015-apply-rules.png)
 
 ### Summary
 

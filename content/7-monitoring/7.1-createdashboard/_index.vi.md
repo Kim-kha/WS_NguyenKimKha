@@ -17,7 +17,7 @@ Trong bước này, chúng ta sẽ tạo comprehensive CloudWatch dashboard đ�
    - Click vào dịch vụ **CloudWatch**
    - Đi đến **Dashboards** ở panel bên trái
 
-![Điều hướng đến CloudWatch](/images/7-monitoring/7.1-createdashboard/cw-001-navigate.png)
+![Điều hướng đến CloudWatch](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.1-createdashboard/cw-001-navigate.png)
 
 ### Bước 2: Tạo Dashboard mới
 
@@ -26,7 +26,7 @@ Trong bước này, chúng ta sẽ tạo comprehensive CloudWatch dashboard đ�
    - Nhập dashboard name: `ZeroTrust-Security-Dashboard`
    - Chọn dashboard type: **Line** (chúng ta sẽ thêm various widget types)
 
-![Tạo Dashboard](/images/7-monitoring/7.1-createdashboard/cw-002-create-dashboard.png)
+![Tạo Dashboard](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.1-createdashboard/cw-002-create-dashboard.png)
 
 ### Bước 3: Thêm EC2 Logs Widget
 
@@ -41,7 +41,7 @@ Trong bước này, chúng ta sẽ tạo comprehensive CloudWatch dashboard đ�
 - **NetworkPacketsIn**
 - **NetworkPacketsOut**
 
-![VPC Flow Logs Widget](/images/7-monitoring/7.1-createdashboard/cw-003-vpc-widget.png)
+![VPC Flow Logs Widget](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.1-createdashboard/cw-003-vpc-widget.png)
 
 ## 🔐 Security Layers Active
 - ✅ WAF Protection: Enabled

@@ -17,7 +17,7 @@ Trong bước này, chúng ta sẽ tạo IAM policy cho application services the
    - Click vào dịch vụ **IAM**
    - Đi đến **Policies** ở panel bên trái
 
-![Điều hướng đến IAM Policies](/images/4-iam-policies/4.1-createapppolicy/iam-001-navigate.png)
+![Điều hướng đến IAM Policies](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.1-createapppolicy/iam-001-navigate.png)
 
 ### Bước 2: Tạo Application Policy
 
@@ -25,7 +25,7 @@ Trong bước này, chúng ta sẽ tạo IAM policy cho application services the
    - Click **"Create policy"**
    - Chọn tab **JSON** để tạo policy nâng cao
 
-![Tạo Policy](/images/4-iam-policies/4.1-createapppolicy/iam-002-create-policy.png)
+![Tạo Policy](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.1-createapppolicy/iam-002-create-policy.png)
 
 ### Bước 3: Cấu hình Application Policy JSON
 
@@ -132,7 +132,7 @@ Trong bước này, chúng ta sẽ tạo IAM policy cho application services the
    - **Name**: `ZeroTrust-Application-Policy`
    - **Description**: `Zero Trust policy cho application tier`
 
-![Policy Review](/images/4-iam-policies/4.1-createapppolicy/iam-004-policy-review.png)
+![Policy Review](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.1-createapppolicy/iam-004-policy-review.png)
 
 ### Bước 5: Tạo và Xác minh Policy
 
@@ -140,7 +140,7 @@ Trong bước này, chúng ta sẽ tạo IAM policy cho application services the
    - Click **"Create policy"**
    - Xác minh policy xuất hiện trong danh sách policies
 
-![Policy Created](/images/4-iam-policies/4.1-createapppolicy/iam-005-policy-created.png)
+![Policy Created](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.1-createapppolicy/iam-005-policy-created.png)
 
 2. **Xem lại Policy Permissions**
    - Click vào policy đã tạo

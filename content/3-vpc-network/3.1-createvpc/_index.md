@@ -20,7 +20,7 @@ In this step, we will create the foundational VPC infrastructure for our Zero Tr
    - Click on **VPC** service
    - You should see the VPC Dashboard
 
-![VPC Console Navigation](../../images/3-vpc-network/3.1-createvpc/vpc-001-console.png)
+![VPC Console Navigation](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-001-console.png)
 
 ### Step 2: Create VPC
 
@@ -28,7 +28,7 @@ In this step, we will create the foundational VPC infrastructure for our Zero Tr
    - Click **"Create VPC"** button
    - Select **"VPC and more"** option (this will create VPC with subnets, route tables, and gateways)
 
-![Create VPC Option](../../images/3-vpc-network/3.1-createvpc/vpc-002-create-vpc.png)
+![Create VPC Option](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-002-create-vpc.png)
 
 2. **Configure VPC Settings**
    - **Name tag**: `ZeroTrust-VPC`
@@ -36,7 +36,7 @@ In this step, we will create the foundational VPC infrastructure for our Zero Tr
    - **IPv6 CIDR block**: No IPv6 CIDR block
    - **Tenancy**: Default
 
-![VPC Configuration](../../images/3-vpc-network/3.1-createvpc/vpc-003-configuration.png)
+![VPC Configuration](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-003-configuration.png)
 
 ### Step 3: Configure Subnets
 
@@ -55,14 +55,14 @@ In this step, we will create the foundational VPC infrastructure for our Zero Tr
 - NAT gateways: 1 per AZ
 - VPC endpoints: S3 Gateway
 
-![Subnet Configuration](../../images/3-vpc-network/3.1-createvpc/vpc-004-subnets.png)
+![Subnet Configuration](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-004-subnets.png)
 
 ### Step 4: Configure DNS Settings
 
 - **Enable DNS hostnames**: ✅ Yes
 - **Enable DNS resolution**: ✅ Yes
 
-![DNS Settings](../../images/3-vpc-network/3.1-createvpc/vpc-005-dns-settings.png)
+![DNS Settings](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-005-dns-settings.png)
 
 ### Step 5: Review and Create
 
@@ -75,7 +75,7 @@ In this step, we will create the foundational VPC infrastructure for our Zero Tr
    - Click **"Create VPC"**
    - Wait for creation process (approximately 3-5 minutes)
 
-![VPC Creation Success](../../images/3-vpc-network/3.1-createvpc/vpc-006-success.png)
+![VPC Creation Success](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-006-success.png)
 
 
 ### Summary

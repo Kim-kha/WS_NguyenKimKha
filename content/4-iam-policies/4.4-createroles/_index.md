@@ -16,7 +16,7 @@ In this step, we will create IAM roles that combine our policies for secure serv
    - In IAM Console, go to **Roles**
    - Click **"Create role"**
 
-![Navigate to Create Role](../../images/4-iam-policies/4.4-createroles/iam-001-navigate.png)
+![Navigate to Create Role](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-001-navigate.png)
 
 ### Step 2: Create Application Service Role
 
@@ -25,7 +25,7 @@ In this step, we will create IAM roles that combine our policies for secure serv
    - Select **EC2** as the service that will assume this role
    - Click **"Next"**
 
-![Select Trusted Entity](../../images/4-iam-policies/4.4-createroles/iam-002-trusted-entity.png)
+![Select Trusted Entity](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-002-trusted-entity.png)
 
 1. **Attach Policies**
    - Search and select: `ZeroTrust-Application-Policy`
@@ -36,7 +36,7 @@ In this step, we will create IAM roles that combine our policies for secure serv
    - **Role name**: `ZeroTrust-ApplicationService-Role`
    - Click **"Create role"**
 
-![Review Application Role](../../images/4-iam-policies/4.4-createroles/iam-005-review-app-role.png)
+![Review Application Role](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-005-review-app-role.png)
 
 ### Step 3: Create Database Service Role
 
@@ -45,7 +45,7 @@ In this step, we will create IAM roles that combine our policies for secure serv
    - Select **AWS service** → **Lambda** 
    - Click **"Next"**
 
-![Database Role Trusted Entity](../../images/4-iam-policies/4.4-createroles/iam-006-db-trusted-entity.png)
+![Database Role Trusted Entity](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-006-db-trusted-entity.png)
 
 1. **Attach Database Policies**
    - Search and select: `ZeroTrust-Database-Policy`
@@ -58,7 +58,7 @@ In this step, we will create IAM roles that combine our policies for secure serv
    - **Role description**: `Zero Trust role for database services with VPC access and monitoring`
    - Click **"Create role"**
 
-![Database Role Review](../../images/4-iam-policies/4.4-createroles/iam-008-db-role-review.png)
+![Database Role Review](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.4-createroles/iam-008-db-role-review.png)
 
 
 ### Step 5: Configure Role Trust Relationships

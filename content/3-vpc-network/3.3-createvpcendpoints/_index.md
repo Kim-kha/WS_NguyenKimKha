@@ -28,14 +28,14 @@ In this step, we will create VPC Endpoints to enable private connectivity to AWS
 - **Service name**: `com.amazonaws.ap-southeast-1.lambda`
 - **Type**: Gateway
 
-![Tạo Lambda Gateway Endpoint](/images/3-vpc-network/3.3-createvpcendpoints/endpoint-002-lambda-gateway.png)
+![Tạo Lambda Gateway Endpoint](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-002-lambda-gateway.png)
 
 2. **Configure VPC and Route Tables**
    - **VPC**: `ZeroTrust-VPC`
    - **Route tables**: Select private subnet route tables
    - **Policy**: Full access 
 
-![S3 Endpoint Configuration](../../images/3-vpc-network/3.3-createvpcendpoints/endpoint-003-lambda-config.png)
+![S3 Endpoint Configuration](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-003-lambda-config.png)
 
 ### Step 3: Create DynamoDB Gateway Endpoint
 
@@ -49,7 +49,7 @@ In this step, we will create VPC Endpoints to enable private connectivity to AWS
 - **Service name**: `com.amazonaws.ap-southeast-1.dynamodb`
 - **Type**: Gateway
 
-![Create DynamoDB Gateway Endpoint](../../images/3-vpc-network/3.3-createvpcendpoints/endpoint-004-dynamodb.png)
+![Create DynamoDB Gateway Endpoint](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-004-dynamodb.png)
 
 2. **Configure Route Tables**
    - **VPC**: `ZeroTrust-VPC`
@@ -75,7 +75,7 @@ In this step, we will create VPC Endpoints to enable private connectivity to AWS
    - **Security groups**: `ZeroTrust-App-SG`
    - **Private DNS names**: Enable
   
-![EC2 Endpoint](/images/3-vpc-network/3.3-createvpcendpoints/endpoint-006-EC2.png)
+![EC2 Endpoint](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-006-EC2.png)
 
 ### Step 5: Create SSM Interface Endpoint
 
@@ -86,7 +86,7 @@ In this step, we will create VPC Endpoints to enable private connectivity to AWS
    - **Subnets**: Private subnets
    - **Security groups**: `ZeroTrust-VPCEndpoint-SG`
 
-![CloudWatch Logs Endpoint](../../images/3-vpc-network/3.3-createvpcendpoints/endpoint-007-SSM.png)
+![CloudWatch Logs Endpoint](../..https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.3-createvpcendpoints/endpoint-007-SSM.png)
 
 
 ### Summary

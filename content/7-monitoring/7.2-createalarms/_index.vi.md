@@ -17,7 +17,7 @@ Trong bước này, chúng ta sẽ tạo comprehensive CloudWatch alarms để m
    - Click vào **Alarms** ở panel bên trái
    - Click **"Create alarm"**
 
-![Điều hướng đến Alarms](/images/7-monitoring/7.2-createalarms/cw-001-navigate-alarms.png)
+![Điều hướng đến Alarms](https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.2-createalarms/cw-001-navigate-alarms.png)
 
 ### Bước 2: Tạo VPC Security Alarm
 

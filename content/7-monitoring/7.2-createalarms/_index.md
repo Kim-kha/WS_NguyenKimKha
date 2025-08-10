@@ -17,7 +17,7 @@ In this step, we will create comprehensive CloudWatch alarms to monitor critical
    - Click on **Alarms** in the left panel
    - Click **"Create alarm"**
 
-![Navigate to Alarms](../../images/7-monitoring/7.2-createalarms/cw-001-navigate-alarms.png)
+![Navigate to Alarms](../..https://kim-kha.github.io/nguyenkimkha.io/images/7-monitoring/7.2-createalarms/cw-001-navigate-alarms.png)
 
 ### Step 2: Create VPC Security Alarm
 

@@ -16,7 +16,7 @@ Trong bước này, chúng ta sẽ tạo Network ACLs để cung cấp lọc c�
    - Trong VPC Console, click **"Network ACLs"** ở panel bên trái
    - Bạn sẽ thấy Network ACLs cho ZeroTrust-VPC
 
-![Điều hướng đến Network ACLs](/images/3-vpc-network/3.4-createnetworkacls/nacl-001-navigate.png)
+![Điều hướng đến Network ACLs](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.4-createnetworkacls/nacl-001-navigate.png)
 
 ### Bước 2: Tạo Private Subnet Network ACL
 
@@ -28,7 +28,7 @@ Trong bước này, chúng ta sẽ tạo Network ACLs để cung cấp lọc c�
 - **Name tag**: `ZeroTrust-Private-NACL`
 - **VPC**: `ZeroTrust-VPC`
 
-![Tạo Private Network ACL](/images/3-vpc-network/3.4-createnetworkacls/nacl-002-create.png)
+![Tạo Private Network ACL](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.4-createnetworkacls/nacl-002-create.png)
 
 ### Bước 3: Cấu hình Inbound Rules cho Private NACL
 
@@ -43,7 +43,7 @@ Trong bước này, chúng ta sẽ tạo Network ACLs để cung cấp lọc c�
 | 140 | SSH | TCP | 22 | 10.0.2.0/24 | ALLOW |
 
 
-![Private NACL Inbound Rules](/images/3-vpc-network/3.4-createnetworkacls/nacl-003-inbound-rules.png)
+![Private NACL Inbound Rules](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.4-createnetworkacls/nacl-003-inbound-rules.png)
 
 ### Bước 4: Cấu hình Outbound Rules cho Private NACL
 
@@ -56,7 +56,7 @@ Trong bước này, chúng ta sẽ tạo Network ACLs để cung cấp lọc c�
 | 120 | Custom TCP | TCP | 1024-65535 | 10.0.0.0/16 | ALLOW |
 
 
-![Private NACL Outbound Rules](/images/3-vpc-network/3.4-createnetworkacls/nacl-004-outbound-rules.png)
+![Private NACL Outbound Rules](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.4-createnetworkacls/nacl-004-outbound-rules.png)
 
 
 ### Tóm tắt

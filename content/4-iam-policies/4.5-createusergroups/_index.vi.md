@@ -16,7 +16,7 @@ Trong bước này, chúng ta sẽ tạo IAM user groups với different access 
    - Trong IAM Console, đi đến **User groups**
    - Click **"Create group"**
 
-![Điều hướng đến User Groups](/images/4-iam-policies/4.5-createusergroups/iam-001-navigate.png)
+![Điều hướng đến User Groups](https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.5-createusergroups/iam-001-navigate.png)
 
 ### Bước 2: Tạo Zero Trust Administrators Group
 

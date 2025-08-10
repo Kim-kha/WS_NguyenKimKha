@@ -16,7 +16,7 @@ In this step, we will create IAM user groups with different access levels follow
    - In IAM Console, go to **User groups**
    - Click **"Create group"**
 
-![Navigate to User Groups](../../images/4-iam-policies/4.5-createusergroups/iam-001-navigate.png)
+![Navigate to User Groups](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.5-createusergroups/iam-001-navigate.png)
 
 ### Step 2: Create Zero Trust Administrators Group
 

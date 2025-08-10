@@ -31,7 +31,7 @@ Trong bước này, chúng ta sẽ tạo Web Access Control List (ACL) để b�
    - **CloudWatch metric name**: `ZeroTrustWebACL`
    - **Resource type**: CloudFront distributions
 
-![Web ACL Details](/images/5-waf-config/5.1-createwebacl/waf-003-webacl-details.png)
+![Web ACL Details](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.1-createwebacl/waf-003-webacl-details.png)
 
 ### Bước 5: Cấu hình Default Action
 
@@ -39,7 +39,7 @@ Trong bước này, chúng ta sẽ tạo Web Access Control List (ACL) để b�
    - Chọn  **default**
 
 
-![Default Action](/images/5-waf-config/5.1-createwebacl/waf-005-default-action.png)
+![Default Action](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.1-createwebacl/waf-005-default-action.png)
 
 ### Bước 6: Xem lại và Tạo
 
@@ -52,14 +52,14 @@ Trong bước này, chúng ta sẽ tạo Web Access Control List (ACL) để b�
    - Click **"Create web ACL"**
    - Chờ quá trình tạo hoàn thành
 
-![Web ACL đã tạo](/images/5-waf-config/5.1-createwebacl/waf-007-created.png)
+![Web ACL đã tạo](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.1-createwebacl/waf-007-created.png)
 
 ### Bước 7: Xác minh Web ACL Creation
 
 1. **Kiểm tra Web ACL Status**
    - Xác minh Web ACL xuất hiện trong danh sách
 
-![Xác minh Web ACL](/images/5-waf-config/5.1-createwebacl/waf-008-verify.png)
+![Xác minh Web ACL](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.1-createwebacl/waf-008-verify.png)
 
 
 ### Tóm tắt

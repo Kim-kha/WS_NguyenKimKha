@@ -20,7 +20,7 @@ Trong bước này, chúng ta sẽ tạo hạ tầng VPC nền tảng cho kiến
    - Click vào dịch vụ **VPC**
    - Bạn sẽ thấy VPC Dashboard
 
-![Điều hướng VPC Console](/images/3-vpc-network/3.1-createvpc/vpc-001-console.png)
+![Điều hướng VPC Console](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-001-console.png)
 
 ### Bước 2: Tạo VPC
 
@@ -28,7 +28,7 @@ Trong bước này, chúng ta sẽ tạo hạ tầng VPC nền tảng cho kiến
    - Click nút **"Create VPC"**
    - Chọn tùy chọn **"VPC and more"** (sẽ tạo VPC cùng với subnets, route tables, và gateways)
 
-![Tùy chọn Tạo VPC](/images/3-vpc-network/3.1-createvpc/vpc-002-create-vpc.png)
+![Tùy chọn Tạo VPC](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-002-create-vpc.png)
 
 2. **Cấu hình VPC Settings**
    - **Name tag**: `ZeroTrust-VPC`
@@ -36,7 +36,7 @@ Trong bước này, chúng ta sẽ tạo hạ tầng VPC nền tảng cho kiến
    - **IPv6 CIDR block**: No IPv6 CIDR block
    - **Tenancy**: Default
 
-![Cấu hình VPC](/images/3-vpc-network/3.1-createvpc/vpc-003-configuration.png)
+![Cấu hình VPC](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-003-configuration.png)
 
 ### Bước 3: Cấu hình Subnets
 
@@ -55,14 +55,14 @@ Trong bước này, chúng ta sẽ tạo hạ tầng VPC nền tảng cho kiến
 - NAT gateways: 1 per AZ
 - VPC endpoints: S3 Gateway
 
-![Cấu hình Subnet](/images/3-vpc-network/3.1-createvpc/vpc-004-subnets.png)
+![Cấu hình Subnet](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-004-subnets.png)
 
 ### Bước 4: Cấu hình DNS Settings
 
 - **Enable DNS hostnames**: ✅ Yes
 - **Enable DNS resolution**: ✅ Yes
 
-![Cài đặt DNS](/images/3-vpc-network/3.1-createvpc/vpc-005-dns-settings.png)
+![Cài đặt DNS](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-005-dns-settings.png)
 
 ### Bước 5: Xem lại và Tạo
 
@@ -75,7 +75,7 @@ Trong bước này, chúng ta sẽ tạo hạ tầng VPC nền tảng cho kiến
    - Click **"Create VPC"**
    - Chờ quá trình tạo (khoảng 3-5 phút)
 
-![Tạo VPC Thành công](/images/3-vpc-network/3.1-createvpc/vpc-006-success.png)
+![Tạo VPC Thành công](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.1-createvpc/vpc-006-success.png)
 
 
 ### Tóm tắt

@@ -16,7 +16,7 @@ Trong bước này, chúng ta sẽ triển khai micro-segmentation bằng cách 
    - Trong VPC Console, click **"Security Groups"** ở panel bên trái
    - Bạn sẽ thấy default security group cho ZeroTrust-VPC
 
-![Điều hướng đến Security Groups](/images/3-vpc-network/3.2-createsecuritygroups/sg-001-navigate.png)
+![Điều hướng đến Security Groups](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.2-createsecuritygroups/sg-001-navigate.png)
 
 ### Bước 2: Tạo Web Tier Security Group
 
@@ -29,7 +29,7 @@ Trong bước này, chúng ta sẽ triển khai micro-segmentation bằng cách 
 - **Description**: `Security group for web tier - only HTTP/HTTPS`
 - **VPC**: `ZeroTrust-VPC`
 
-![Tạo Web Security Group](/images/3-vpc-network/3.2-createsecuritygroups/sg-002-create-web-sg.png)
+![Tạo Web Security Group](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.2-createsecuritygroups/sg-002-create-web-sg.png)
 
 2. **Cấu hình Inbound Rules**
 
@@ -39,7 +39,7 @@ Trong bước này, chúng ta sẽ triển khai micro-segmentation bằng cách 
 | HTTPS | TCP | 443 | 0.0.0.0/0 | Allow HTTPS from internet |
 
 
-![Web Security Group Inbound Rules](/images/3-vpc-network/3.2-createsecuritygroups/sg-003-web-inbound.png)
+![Web Security Group Inbound Rules](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.2-createsecuritygroups/sg-003-web-inbound.png)
 
 3. **Cấu hình Outbound Rules**
 
@@ -53,7 +53,7 @@ Trong bước này, chúng ta sẽ triển khai micro-segmentation bằng cách 
    - **Description**: `Security group for application tier - restricted access`
    - **VPC**: `ZeroTrust-VPC`
 
-![Tạo App Security Group](/images/3-vpc-network/3.2-createsecuritygroups/sg-005-create-app-sg.png)
+![Tạo App Security Group](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.2-createsecuritygroups/sg-005-create-app-sg.png)
 
 2. **Cấu hình Inbound Rules**
 
@@ -77,7 +77,7 @@ Trong bước này, chúng ta sẽ triển khai micro-segmentation bằng cách 
 | MySQL/Aurora | TCP | 3306 | ZeroTrust-App-SG | MySQL database access |
 | PostgreSQL | TCP | 5432 | ZeroTrust-App-SG | PostgreSQL access |
 
-![Database Security Group](/images/3-vpc-network/3.2-createsecuritygroups/sg-007-db-sg.png)
+![Database Security Group](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.2-createsecuritygroups/sg-007-db-sg.png)
 
 ### Bước 5: Tạo Bastion Security Group
 
@@ -92,7 +92,7 @@ Trong bước này, chúng ta sẽ triển khai micro-segmentation bằng cách 
 |------|----------|------------|--------|-------------|
 | SSH | TCP | 22 | My IP | SSH access  |
 
-![Bastion Security Group](/images/3-vpc-network/3.2-createsecuritygroups/sg-008-bastion-sg.png)
+![Bastion Security Group](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.2-createsecuritygroups/sg-008-bastion-sg.png)
 
 ### Bước 6: Xác minh Security Groups
 
@@ -102,7 +102,7 @@ Trong bước này, chúng ta sẽ triển khai micro-segmentation bằng cách 
    - ZT-DB-SG: Database isolation
    - ZT-Bastion-SG: Admin access
 
-![Tổng quan Security Groups](/images/3-vpc-network/3.2-createsecuritygroups/sg-009-overview.png)
+![Tổng quan Security Groups](https://kim-kha.github.io/nguyenkimkha.io/images/3-vpc-network/3.2-createsecuritygroups/sg-009-overview.png)
 
 ### Tóm tắt
 

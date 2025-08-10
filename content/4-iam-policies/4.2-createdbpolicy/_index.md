@@ -16,7 +16,7 @@ In this step, we will create a highly restrictive IAM policy for database access
    - In IAM Console, go to **Policies**
    - Click **"Create policy"**
 
-![Navigate to Create Policy](../../images/4-iam-policies/4.2-createdbpolicy/iam-001-navigate.png)
+![Navigate to Create Policy](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.2-createdbpolicy/iam-001-navigate.png)
 
 ### Step 2: Create Database Policy JSON
 
@@ -126,7 +126,7 @@ In this step, we will create a highly restrictive IAM policy for database access
    - Click **"Create policy"**
    - Verify creation success
 
-![Policy Created](../../images/4-iam-policies/4.2-createdbpolicy/iam-004-policy-created.png)
+![Policy Created](../..https://kim-kha.github.io/nguyenkimkha.io/images/4-iam-policies/4.2-createdbpolicy/iam-004-policy-created.png)
 
 
 ### Summary

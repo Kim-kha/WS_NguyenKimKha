@@ -17,7 +17,7 @@ Trong bước này, chúng ta sẽ thêm AWS managed rule groups vào Web ACL đ
    - Đi đến tab **Rules**
    - Click **"Add rules"** → **"Add managed rule groups"**
 
-![Truy cập Web ACL Rules](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-001-access-rules.png)
+![Truy cập Web ACL Rules](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-001-access-rules.png)
 
 ### Bước 2: Thêm AWS Core Rule Set
 
@@ -26,13 +26,13 @@ Trong bước này, chúng ta sẽ thêm AWS managed rule groups vào Web ACL đ
    - Chọn **Core rule set**
    - Điều này bảo vệ chống lại OWASP Top 10 vulnerabilities
 
-![Thêm Core Rule Set](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-002-core-ruleset.png)
+![Thêm Core Rule Set](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-002-core-ruleset.png)
 
 2. **Cấu hình Core Rule Set**
    - **Version**: Giữ mặc định 
    - **Action**: Block
 
-![Cấu hình Core Rule Set](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-003-configure-core.png)
+![Cấu hình Core Rule Set](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-003-configure-core.png)
 
 ### Bước 3: Thêm Known Bad Inputs Rule Set
 
@@ -40,13 +40,13 @@ Trong bước này, chúng ta sẽ thêm AWS managed rule groups vào Web ACL đ
    - Chọn **Known bad inputs**
    - Điều này block requests với malicious payloads
 
-![Thêm Known Bad Inputs](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-004-known-bad-inputs.png)
+![Thêm Known Bad Inputs](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-004-known-bad-inputs.png)
 
 2. **Cấu hình Known Bad Inputs**
    - **Action**: Block
    - **Version**: Giữ mặc định 
 
-![Cấu hình Known Bad Inputs](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-005-configure-known-bad.png)
+![Cấu hình Known Bad Inputs](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-005-configure-known-bad.png)
 
 ### Bước 4: Thêm SQL Injection Rule Set
 
@@ -54,13 +54,13 @@ Trong bước này, chúng ta sẽ thêm AWS managed rule groups vào Web ACL đ
    - Chọn **SQL database**
    - Bảo vệ chống lại SQL injection attacks
 
-![Thêm SQL Protection](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-006-sql-protection.png)
+![Thêm SQL Protection](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-006-sql-protection.png)
 
 2. **Cấu hình SQL Protection**
    - **Action**: Block
    - **Version**: Default
 
-![Cấu hình SQL Protection](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-007-configure-sql.png)
+![Cấu hình SQL Protection](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-007-configure-sql.png)
 
 ### Bước 5: Thêm Rate Limiting Rule
 
@@ -74,7 +74,7 @@ Trong bước này, chúng ta sẽ thêm AWS managed rule groups vào Web ACL đ
    - **Rate limit**: 2000 requests per 5 minutes
    - **Action**: Block
 
-![Cấu hình Rate Limiting](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-013-configure-rate-limit.png)
+![Cấu hình Rate Limiting](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-013-configure-rate-limit.png)
 
 ### Bước 6: Xem lại và Apply Rules
 
@@ -88,7 +88,7 @@ Trong bước này, chúng ta sẽ thêm AWS managed rule groups vào Web ACL đ
    - Click **"Save"** để apply tất cả rules
    - Xác minh rules active và properly configured
 
-![Apply Rules](/images/5-waf-config/5.2-addmanagedrulesgroups/waf-015-apply-rules.png)
+![Apply Rules](https://kim-kha.github.io/nguyenkimkha.io/images/5-waf-config/5.2-addmanagedrulesgroups/waf-015-apply-rules.png)
 
 ### Tóm tắt
 
